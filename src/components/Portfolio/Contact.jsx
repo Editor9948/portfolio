@@ -82,7 +82,7 @@ const Contact = () => {
               <Label htmlFor="email">Email</Label>
               <Input
                 id="email"
-                name="email"
+                name="email" 
                 type="email"
                 required
                 placeholder="john@company.com"
