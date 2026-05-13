@@ -58,7 +58,7 @@ const Hero = () => {
               <a href="#contact">Get In Touch</a>
             </Button>
             <Button asChild variant="ghost" size="lg">
-              <a href="/oladapo_resume.pdf" target="_blank" rel="noreferrer" download>
+              <a href="/Oladapo_Resume.pdf" target="_blank" rel="noreferrer" download="Oladapo_Resume.pdf">
                 <Download size={18} className="mr-1" /> Download CV
               </a>
             </Button>
