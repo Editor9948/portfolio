@@ -41,7 +41,7 @@ const About = () => {
                 <div className="text-center">
                   <p className="text-2xl font-semibold">Oladapo A.O.</p>
                   <p className="text-sm uppercase tracking-[0.3em] text-muted-foreground">
-                    Full-stack Developer
+                    Software Developer
                   </p>
                 </div>
               </div>
